@@ -74,11 +74,12 @@ export const LINEUPS: Lineup[] = [
   },
   {
     // istoe.com.br/the-town-2027-slipknot-marilyn-manson-atracoes (28/09/2026)
+    // exame.com/pop/the-town-2027-anuncia-bon-jovi-para-show-unico-no-brasil (01/12/2026)
     match: 'The Town',
     title: 'The Town 2027',
     days: {
       '2027-09-04': ['Slipknot', 'Marilyn Manson'],
-      '2027-09-05': [],
+      '2027-09-05': ['Bon Jovi'],
       '2027-09-06': [],
       '2027-09-11': [],
       '2027-09-12': [],
